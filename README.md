@@ -1,11 +1,14 @@
-# G2 Chat Mirror 설치 파일
+# G2 Chat Mirror 설치 파일 / Downloads
 
 Even Realities G2 안경에 ChatGPT·Claude 대화를 띄우고 음성으로 답장하는 앱의 설치 파일입니다.
 
 | 파일 | 설명 |
 |---|---|
-| [g2-mirror-0.4.1.apk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-mirror-0.4.1.apk) | 안드로이드 앱 (64비트 폰) |
-| [g2-chat-mirror-0.2.3.ehpk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-chat-mirror-0.2.3.ehpk) | 안경 앱 (Even Hub) |
+| [g2-mirror-0.5.0.apk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-mirror-0.5.0.apk) | 안드로이드 앱 (64비트 폰) |
+| [g2-chat-mirror-0.3.0.ehpk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-chat-mirror-0.3.0.ehpk) | 안경 앱 (Even Hub) |
+
+언어 / Languages: 한국어, English, 日本語, 简体中文, 繁體中文, Español, Français, Deutsch, Português (폰 언어를 따름 / follows the phone language).
+음성 받아쓰기는 폰 안에서 한국어·일본어·중국어·영어·광둥어를 처리합니다 (Speech to text runs on the phone for Korean, Japanese, Chinese, English and Cantonese).
 
 ## 업데이트
 
