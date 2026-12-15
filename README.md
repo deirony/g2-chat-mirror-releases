@@ -5,7 +5,7 @@ Even Realities G2 안경에 ChatGPT·Claude 대화를 띄우고 음성으로 답
 | 파일 | 설명 |
 |---|---|
 | [g2-mirror-0.4.1.apk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-mirror-0.4.1.apk) | 안드로이드 앱 (64비트 폰) |
-| [g2-chat-mirror-0.2.2.ehpk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-chat-mirror-0.2.2.ehpk) | 안경 앱 (Even Hub) |
+| [g2-chat-mirror-0.2.3.ehpk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-chat-mirror-0.2.3.ehpk) | 안경 앱 (Even Hub) |
 
 ## 업데이트
 
