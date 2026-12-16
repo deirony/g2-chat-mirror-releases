@@ -10,7 +10,7 @@ Installers for an app that mirrors your phone's ChatGPT or Claude conversation t
 
 | 파일 / File | 설명 / Description |
 |---|---|
-| [g2-mirror-0.5.5.apk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-mirror-0.5.5.apk) | 안드로이드 앱 (64비트 폰) / Android app (64-bit phones) |
+| [chat-mirror-0.6.0.apk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/chat-mirror-0.6.0.apk) | 안드로이드 앱 (64비트 폰) / Android app (64-bit phones) |
 | [g2-chat-mirror-0.3.0.ehpk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-chat-mirror-0.3.0.ehpk) | 안경 앱 (Even Hub) / Glasses app (Even Hub) |
 
 언어 / Languages: 한국어, English, 日本語, 简体中文, 繁體中文, Español, Français, Deutsch, Português (폰 언어를 따름 / follows the phone language).
@@ -24,11 +24,17 @@ Download only from **this repository**. APKs from elsewhere may be tampered with
 공식 APK의 서명 인증서 SHA-256 / Signing certificate SHA-256 of official APKs:
 
 ```
-0f98e701575a7c7b26d31b95ae9ad184719c2767d15659d6f087ea807d2a4d56
+ccd67fd69d4505d4c446704dd54194d70d8c40adb94811a4d637f7c898188a0a
 ```
 
-`apksigner verify --print-certs g2-mirror-*.apk` 결과가 위 값과 다르면 설치하지 마세요. 앱 안 업데이트는 같은 서명일 때만 설치됩니다.
+`apksigner verify --print-certs chat-mirror-*.apk` 결과가 위 값과 다르면 설치하지 마세요. 앱 안 업데이트는 같은 서명일 때만 설치됩니다.
 If `apksigner verify --print-certs` shows a different value, do not install it. In-app updates only install when the signature matches.
+
+## 0.5.x 에서 옮겨 오기 / Moving from 0.5.x
+
+0.6.0부터 앱 ID가 `io.github.deirony.chatmirror` 로 바뀌었고, Android 개발자 인증에 등록된 정식 키로 서명합니다. 폰에서는 **다른 앱**으로 보이므로 **예전 앱(G2 Mirror / Chat Mirror 0.5.x)을 먼저 지운 뒤** 새 APK를 설치하세요. 두 앱을 같이 두면 안경 연결이 충돌합니다. 설정(OpenAI 키, 접근성 허용, 음성 모델)은 새 앱에서 다시 해야 합니다.
+
+From 0.6.0 the app ID is `io.github.deirony.chatmirror`, signed with the official key registered for Android developer verification. Your phone treats it as a **different app**: **uninstall the old 0.5.x app first**, then install the new APK. Keeping both breaks the glasses connection. Set up the app again (OpenAI key, accessibility, speech model).
 
 ## 업데이트 / Updates
 
