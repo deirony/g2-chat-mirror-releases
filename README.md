@@ -10,7 +10,7 @@ Installers for an app that mirrors your phone's ChatGPT or Claude conversation t
 
 | 파일 / File | 설명 / Description |
 |---|---|
-| [g2-mirror-0.5.2.apk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-mirror-0.5.2.apk) | 안드로이드 앱 (64비트 폰) / Android app (64-bit phones) |
+| [g2-mirror-0.5.3.apk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-mirror-0.5.3.apk) | 안드로이드 앱 (64비트 폰) / Android app (64-bit phones) |
 | [g2-chat-mirror-0.3.0.ehpk](https://github.com/deirony/g2-chat-mirror-releases/raw/main/g2-chat-mirror-0.3.0.ehpk) | 안경 앱 (Even Hub) / Glasses app (Even Hub) |
 
 언어 / Languages: 한국어, English, 日本語, 简体中文, 繁體中文, Español, Français, Deutsch, Português (폰 언어를 따름 / follows the phone language).
